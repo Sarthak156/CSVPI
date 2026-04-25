@@ -1,6 +1,6 @@
 # Python Data Analysis CLI + Web App
 
-A portfolio-ready Python project that analyzes CSV files from the command line and through a Streamlit web app.
+A Python project that analyzes CSV files from the command line and through a Streamlit web app.
 
 ## Features
 
@@ -102,15 +102,7 @@ Generated in `output/`:
 - `*_line.png`
 - `cleaned_data.csv`
 
-## Deploy (Streamlit Community Cloud)
-
-1. Push this repository to GitHub.
-2. Go to Streamlit Community Cloud.
-3. Connect your GitHub repository.
-4. Set the app entry file to `app.py`.
-5. Deploy.
-
-## Recruiter-Friendly Pitch
+## Pitch
 
 This project demonstrates practical data analysis skills with both developer and recruiter workflows:
 
@@ -118,6 +110,3 @@ This project demonstrates practical data analysis skills with both developer and
 - Web UI for non-technical users and live demos
 - Data cleaning, analysis, visualization, and report export in one project
 
-## License
-
-Use this project for learning and portfolio purposes.
